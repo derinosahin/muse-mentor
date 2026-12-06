@@ -29,3 +29,13 @@ h2{font-size:clamp(25px,3vw,38px)}h3{font-size:clamp(19px,1.8vw,23px)}
 @media(max-width:600px){body{font-size:16px}.hero h1{font-size:clamp(31px,8vw,46px)}.hero h2{font-size:24px}.example-tabs{gap:6px}.example-tabs .plan-tab{min-height:92px;font-size:12px;padding:12px 4px;gap:7px}.example-tabs .plan-tab svg{width:26px;height:26px}.study-switch{gap:6px;padding:9px}.study-switch button{font-size:11px;padding:7px 4px}.thumb{width:42px;height:42px}.study-detail{grid-template-columns:1fr;min-height:0}.annotated-art{width:min(100%,calc(285px * var(--ratio)))}.study-feedback{padding:22px}.credit{grid-template-columns:1fr}.credit dl{grid-template-columns:1fr}.credit .image-wrap{max-width:270px}.contact-icon svg{width:18px}.header nav{gap:6px 12px}.sound-toggle{font-size:11px}.page-intro h1{font-size:clamp(28px,7vw,40px)}}
 
 .preview-sound-control{display:flex;justify-content:flex-end;margin:12px 0 16px}.preview-sound-control .sound-toggle{font-size:13px}
+
+/* Accessibility review: preserve headings, readable metadata and a recognizable file picker. */
+.header nav .current-page{padding:10px 0;border-bottom:1px solid currentColor;text-decoration:none}
+.art-index,.kicker{font-size:13px}
+.file-label span{font-weight:600;text-decoration:none;border:1px solid currentColor;padding:5px 12px;border-radius:3px}
+.drop-zone p{font:500 17px/1.5 var(--body)}
+.price{font:italic 17px/1.5 var(--body)}
+.foot-brand p{font-size:17px}
+.study-figure figcaption,.icon-samples small{font-size:13px}
+@media(max-width:600px){.study-switch button,.example-tabs .plan-tab{font-size:13px}}
